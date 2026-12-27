@@ -73,6 +73,7 @@ jobs:
       # the test library when the path is aliased, which leaves the test executable without tests.
       - name: Build on Windows
         if: runner.os == 'Windows'
+        shell: pwsh
         run: .\gradlew.bat build --no-daemon
 
       # Unlike 'make check', which builds SDL only for targets with test tasks, this builds it for every target.
