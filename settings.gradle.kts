@@ -6,7 +6,7 @@ pluginManagement {
         mavenLocal()
     }
     plugins {
-        val conventionPluginsVersion = "v65"
+        val conventionPluginsVersion = "v66"
         id("io.technoirlab.cmake-import") version "1.4.0"
         id("io.technoirlab.conventions.android-application") version conventionPluginsVersion
         id("io.technoirlab.conventions.kotlin-multiplatform-application") version conventionPluginsVersion
